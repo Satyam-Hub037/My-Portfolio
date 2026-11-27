@@ -2,8 +2,6 @@ const card = document.getElementById('profile-card');
 const themeToggle = document.getElementById('theme-toggle');
 const statusText = document.getElementById('status-text');
 const statusButton = document.getElementById('status-button');
-const followerCount = document.getElementById('follower-count');
-const followButton = document.getElementById('follow-button');
 
 themeToggle.addEventListener('click', () => {
   const isDark = card.classList.toggle('dark-mode');
